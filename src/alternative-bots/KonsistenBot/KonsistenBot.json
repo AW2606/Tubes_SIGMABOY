@@ -1,0 +1,13 @@
+{
+  "name": "KonsistenBot",
+  "version": "1.0",
+  "authors": ["Adhitya", "Annan", "Adi"],
+  "description": "Bot yang memiliki sifat yang konsisten dan dapat diandalkan.",
+  "homepage": "",
+  "countryCodes": [
+    "us",
+    "dk"
+  ],
+  "platform": ".Net 10.0",
+  "programmingLang": "C# 10.0"
+}

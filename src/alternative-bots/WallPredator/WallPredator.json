@@ -1,0 +1,9 @@
+{
+  "name": "WallPredator",
+  "version": "1.0",
+  "authors": ["Adhitya", "Annan", "Adi"],
+  "description": "Bot yang menghancurkan lawan dekat tembok",
+  "countryCodes": ["id"],
+  "platform": ".Net",
+  "programmingLang": "C#"
+}

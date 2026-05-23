@@ -1,0 +1,9 @@
+{
+  "name": "OrbitSniper",
+  "version": "1.0",
+ "authors": ["Adhitya", "Annan", "Adi"],
+  "description": "Bot yang mengorbit di arena",
+  "countryCodes": ["id"],
+  "platform": ".Net",
+  "programmingLang": "C#"
+}
